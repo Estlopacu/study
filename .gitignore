@@ -40,6 +40,4 @@ temp/
 *.class
 *.o
 
-# Project specific ignores
-kata-machine/
 
