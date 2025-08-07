@@ -1,0 +1,45 @@
+# Dependency folders (recursive)
+node_modules/
+bower_components/
+
+# Logs (recursive)
+*.log
+logs/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Build and dist folders (recursive)
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+
+# Test coverage
+coverage/
+
+# IDE/editor settings (recursive)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Lock files
+*.lock
+
+# Optional: Ignore everything in all `tmp` or `temp` folders
+tmp/
+temp/
+
+# Optional: Ignore compiled files
+*.out
+*.class
+*.o
+
+# Project specific ignores
+kata-machine/
+
